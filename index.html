@@ -1,0 +1,209 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>personal portfolio website</title>
+    <link rel="stylesheet" href="style.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.2/css/all.min.css">
+</head>
+<body>
+    <div id="header">
+        <div class="container">
+            <nav>
+             <img src= "image/logo.jpg" class="logo"> 
+                <ul>
+                    <li><a href="#">Home</a></li>
+                    <li><a href="#">About</a></li>
+                    <li><a href="#">Services</a></li>
+                    <li><a href="#">Portfolio</a></li>
+                    <li><a href="#">Contact</a></li>
+                </ul>
+            </nav>
+            <div class="header-text">
+                <p>UI/UX Designer</p>
+                <h1>Hi, I'm <span>Kalyan Ghosh</span><br> from purba barddhaman</h1>
+            </div>
+        </div>
+    </div>
+
+    <!--------about----------->
+    <div id="about">
+        <div class="container">
+            <div class="row">
+                <div class="about-col-1">
+                <!-- <img src="image/user.jpg"> -->
+                </div>
+                <div class="about-col-2">
+                    <h1 class="sub-title">about Me</h1>
+                    <p>Lorem ipsum dolor sit amet consectetur adipisicing elit. Eligendi quos aliquid itaque amet in officia sunt labore est atque rem modi, quaerat provident, dolorem qui laboriosam nemo veniam, maiores excepturi.</p>
+                    
+                    <div class="tab-titles">
+                        <p class="tab-links active-link" onclick="opentab('skills')">Skills</p>
+                        <p class="tab-links" onclick="opentab('experience')">Experience</p>
+                        <p class="tab-links" onclick="opentab('education')">Education</p>
+                    </div>
+                    <div class="tab-contents active-tab" id="Skills">
+                        <ul>
+                            <li><span>Ms Word</span><br>Master In Ms word</li>
+                            <li><span>Web Development</span><br>Web app development</li>
+                        </ul>
+                    </div>
+                    <div class="tab-contents" id="experience">
+                        <ul>
+                          <li><span>Web Development</span><br>Building Websites</li>
+                        </ul>
+                    </div>
+                    <div class="tab-contents" id="education">
+                         <ul>
+                            <li><span>2026</span><br>Doing BCA from Brainware University</li>
+                            <li><span>2023</span><br>From West Bengal Board Of Higher Secondary Education(80.4%)</li>
+                            <li><span>2021</span><br>West Bengal Board Of Secondary Education(83.5%)</li>
+                        </ul>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </div>
+    <div id = "Services">
+        <div class = "container">
+            <h1 class = "sub-title">My Services</h1>
+            <div class = "Services-list">
+                <div>
+                    <i class="fa-solid fa-code"></i>
+                    <h2>Web Design</h2>
+                    <p>Lorem ipsum dolor sit amet consectetur adipisicing elit. Quo sapiente, asperiores, perspiciatis possimus distinctio iure fuga iste veritatis ab iusto fugit perferendis maxime a! Nostrum alias quis ipsam repellat assumenda.</p>
+                    <a href = "#">Learn more</a>
+                </div>
+                <div>
+                    <i class="fa-solid fa-crop-simple"></i>
+                    <h2>UI/UX Design</h2>
+                    <p>Lorem ipsum dolor sit amet consectetur adipisicing elit. Quo sapiente, asperiores, perspiciatis possimus distinctio iure fuga iste veritatis ab iusto fugit perferendis maxime a! Nostrum alias quis ipsam repellat assumenda.</p>
+                    <a href = "#">Learn more</a>
+                </div>
+            </div>
+        </div>
+    </div>
+
+        <div id="portfolio">
+        <div class="container">
+            <div class="sub-title">
+                <h1>My Work</h1>
+                <div class="work-list">
+                    <div class="work">
+                        <img src="image/work-1.jpg" alt="">
+                        <div class="layer">
+                            <h3>Social Media App</h3>
+                            <p>Lorem ipsum dolor, sit amet consectetur adipisicing elit. Quo impedit, natus explicabo
+                                dolor perferendis doloremque.</p>
+                            <a href="#"><i class="fa-solid fa-arrow-up-right-from-square"></i></a>
+                        </div>
+                    </div>
+
+                    <div class="work">
+                        <img src="image/work-2.jpg" alt="">
+                        <div class="layer">
+                            <h3>Social </h3>
+                            <p>Lorem ipsum dolor, sit amet consectetur adipisicing elit. Quo impedit, natus explicabo
+                                dolor perferendis doloremque.</p>
+                            <a href="#"><i class="fa-solid fa-arrow-up-right-from-square"></i></a>
+                        </div>
+                    </div>
+
+                    <div class="work">
+                        <img src="image/work-3.jpg" alt="">
+                        <div class="layer">
+                            <h3>Social App</h3>
+                            <p>Lorem ipsum dolor, sit amet consectetur adipisicing elit. Quo impedit, natus explicabo
+                                dolor perferendis doloremque.</p>
+                            <a href="#"><i class="fa-solid fa-arrow-up-right-from-square"></i></a>
+                        </div>
+                    </div>
+                </div>
+                <a href="#" class="btn">See More</a>
+            </div>
+        </div>
+    </div>
+
+    <!-- contact -->
+
+    <div id="contact">
+        <div class="container">
+            <div class="row">
+                <div class="contact-left">
+                    <h1 class="sub-title">Contact Me</h1>
+                    <p> <i class="fa-solid fa-envelope"></i> thisiskalyan2004@gmail.com</p>
+                    <p><i class="fa-solid fa-square-phone"></i> 0123456789</p>
+                    <div class="social-icons">
+                        <a href="#"><i class="fa-brands fa-facebook-f"></i></a>
+                        <a href="#"><i class="fa-brands fa-instagram"></i></a>
+                        <a href="#"><i class="fa-brands fa-linkedin-in"></i></a>
+                        <a href="#"><i class="fa-brands fa-github"></i></a>
+                        <a href="#"><i class="fa-brands fa-whatsapp"></i></a>
+                    </div>
+                    <a href="#" class="btn btn-2">Download CV</a>
+                </div>
+
+
+                <div class="contact-right">
+                    <form>
+                        <input type="text" name="Name" id="" placeholder="Your Name" required>
+                        <input type="email" name="Email" id="" placeholder="Your Email" required>
+                        <textarea name="Message" rows="6" placeholder="Your Message"></textarea>
+                        <button type="submit" class="btn btn-2">Submit</button>
+                    </form>
+
+                </div>
+            </div>
+        </div>
+        <div class="copyright">
+            <p> Copyright &copy; AkuVerse. Made by <i class="fa-solid fa-heart"></i> Kalyan Ghosh</p>
+        </div>
+    </div>
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+    <!-- --------------------------- Script ---------------------------- -->
+
+    <script>
+        var tablinks = document.getElementsByClassName("tab-links");
+        var tabcontents = document.getElementsByClassName("tab-contents");
+
+        function opentab(tabname) {
+            for (tablink of tablinks) {
+                tablink.classList.remove("active-link");
+            }
+
+            for (tabcontent of tabcontents) {
+                tabcontent.classList.remove("active-tab");
+            }
+
+            event.currentTarget.classList.add("active-link");
+            document.getElementById(tabname).classList.add("active-tab");
+        }
+    </script>
+</body>
+</html>
